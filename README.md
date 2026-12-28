@@ -47,6 +47,7 @@ The planned commercial model combines a useful free offering with optional paid 
 
 ## Documentation
 
+- [Brand system](docs/BRAND_SYSTEM.md)
 - [Product overview](docs/PRODUCT_OVERVIEW.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Security and responsible reporting](SECURITY.md)
