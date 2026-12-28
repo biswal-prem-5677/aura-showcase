@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">AURA symbol</title>
+  <desc id="desc">An orange aperture surrounding a central point, with a white foundation.</desc>
+  <rect width="128" height="128" rx="28" fill="#191919"/>
+  <path d="M25 79.5 49.4 34.8a16.7 16.7 0 0 1 29.2 0L103 79.5" fill="none" stroke="#E96832" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 92.5h56" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="68" r="7" fill="#FFFFFF"/>
+</svg>
