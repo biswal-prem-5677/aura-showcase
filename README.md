@@ -5,7 +5,7 @@
 AURA is a personal AI operating environment designed to bring conversation, computer operation, memory and delegated work into one coherent desktop workspace.
 
 <p align="center">
-  <img src="assets/aura-logo.png" width="520" alt="AURA">
+  <img src="assets/aura-mark.svg" width="180" alt="AURA approved logo">
 </p>
 
 <p align="center">
