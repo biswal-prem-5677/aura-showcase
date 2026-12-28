@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-  <title id="title">AURA symbol</title>
-  <desc id="desc">An orange open portal converging beneath a white point, grounded by a white line.</desc>
-  <rect width="128" height="128" rx="28" fill="#191919"/>
-  <circle cx="64" cy="17" r="6" fill="#FFFFFF"/>
-  <path d="M22 94C31 62 52 53 63 27M106 94C97 62 76 53 65 27" fill="none" stroke="#E96832" stroke-width="8" stroke-linecap="round"/>
-  <path d="M42 103h44" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="aura-title aura-desc">
+  <title id="aura-title">AURA</title>
+  <desc id="aura-desc">A geometric charcoal A crossed by a clean orange arc.</desc>
+  <path fill="#191919" fill-rule="evenodd" d="M50 8 C53 8 55 10 57 14 L88 88 C89 91 87 93 84 93 H72 L50 42 L28 93 H16 C13 93 11 91 12 88 L43 14 C45 10 47 8 50 8 Z M50 34 L40 62 H60 Z"/>
+  <path fill="#E96832" d="M12 82 C31 60 59 43 88 43 C68 50 41 69 12 82 Z"/>
 </svg>
