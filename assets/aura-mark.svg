@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="aura-title aura-desc">
-  <title id="aura-title">AURA</title>
-  <desc id="aura-desc">A geometric charcoal A crossed by a clean orange arc.</desc>
-  <path fill="#191919" fill-rule="evenodd" d="M50 8 C53 8 55 10 57 14 L88 88 C89 91 87 93 84 93 H72 L50 42 L28 93 H16 C13 93 11 91 12 88 L43 14 C45 10 47 8 50 8 Z M50 34 L40 62 H60 Z"/>
-  <path fill="#E96832" d="M12 82 C31 60 59 43 88 43 C68 50 41 69 12 82 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">AURA</title>
+  <desc id="desc">A bold charcoal geometric A crossed by a single orange rising sweep.</desc>
+  <rect width="512" height="512" rx="36" fill="#F7F6F2"/>
+  <path fill="#191919" fill-rule="evenodd" d="M256 54c13 0 24 8 30 21l151 337c5 12-1 23-14 23h-76L256 205 165 435H89c-13 0-19-11-14-23L226 75c6-13 17-21 30-21Zm0 112-59 151h118l-59-151Z"/>
+  <path fill="#E96832" d="M73 394c68-91 184-158 333-166-112 31-221 91-333 166Z"/>
 </svg>
