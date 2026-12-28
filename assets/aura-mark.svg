@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-  <title id="title">AURA</title>
-  <desc id="desc">A bold geometric charcoal A crossed by a single orange rising sweep.</desc>
-  <rect width="512" height="512" rx="28" fill="#F7F6F2"/>
-  <path fill="#191919" d="M190 82 H322 L442 414 H354 L256 178 L158 414 H70 Z"/>
-  <path fill="#E96832" d="M68 397 C155 291 290 222 445 220 C317 255 180 340 68 397 Z"/>
-</svg>
